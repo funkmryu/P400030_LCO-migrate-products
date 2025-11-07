@@ -1,0 +1,4 @@
+unit_id,unit_sku,main_item_id,name,main_sku,main_embed_code,main_downloadable_file_name,resume_item_id,resume_sku,resume_file_name,attached_tool_sku,attached_tool_item_id,attached_tool_file_name,created_at,updated_at
+14309,2020Q001,13826,第１巻　1部　ダウンロード,QE2001,,QE2001.exe,,,,,,,2019-12-17 05:16:56.122908,2019-12-23 08:00:52.215344
+14309,2020Q001,13832,第２巻　2部　ダウンロード,QE2002,,QE2002.exe,,,,,,,2019-12-17 05:32:10.762020,2019-12-23 08:01:48.326441
+14309,2020Q001,13838,第３巻　3部　ダウンロード,QE2003,,QE2003.exe,,,,,,,2019-12-17 05:40:11.922102,2019-12-23 08:02:26.701880
